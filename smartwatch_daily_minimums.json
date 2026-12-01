@@ -4974,5 +4974,53 @@
       "first_observation": "11:46",
       "last_observation": "12:04"
     }
+  },
+  {
+    "date": "2026-11-28",
+    "temperature": {
+      "representative_c": null,
+      "minimum_c": 7.59
+    },
+    "method": "daily_minimum",
+    "confidence": "low",
+    "source": {
+      "device": "smartwatch",
+      "sessions": 1,
+      "observations": 27,
+      "first_observation": "08:20",
+      "last_observation": "08:33"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "temperature": {
+      "representative_c": null,
+      "minimum_c": 8.09
+    },
+    "method": "daily_minimum",
+    "confidence": "low",
+    "source": {
+      "device": "smartwatch",
+      "sessions": 1,
+      "observations": 78,
+      "first_observation": "11:23",
+      "last_observation": "11:44"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "temperature": {
+      "representative_c": null,
+      "minimum_c": 8.19
+    },
+    "method": "daily_minimum",
+    "confidence": "low",
+    "source": {
+      "device": "smartwatch",
+      "sessions": 1,
+      "observations": 59,
+      "first_observation": "13:59",
+      "last_observation": "14:16"
+    }
   }
 ]

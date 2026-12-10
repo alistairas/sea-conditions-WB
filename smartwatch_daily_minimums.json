@@ -5038,5 +5038,21 @@
       "first_observation": "11:22",
       "last_observation": "11:40"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "temperature": {
+      "representative_c": null,
+      "minimum_c": 6.59
+    },
+    "method": "daily_minimum",
+    "confidence": "low",
+    "source": {
+      "device": "smartwatch",
+      "sessions": 1,
+      "observations": 53,
+      "first_observation": "11:29",
+      "last_observation": "11:49"
+    }
   }
 ]

@@ -24,193 +24,193 @@
   "source": "Open Waters / Neaps tide predictions using TICON-4 harmonics",
   "source_url": "https://openwaters.io/api",
   "not_for_navigation": true,
-  "generated_at": "2026-12-24T11:37:24.552836+00:00",
+  "generated_at": "2026-12-25T11:36:20.002160+00:00",
   "events": [
     {
-      "time": "2026-12-24T02:57:25.041Z",
-      "label": "High",
-      "type": "High",
-      "height_m": 5.12
-    },
-    {
-      "time": "2026-12-24T09:23:08.295Z",
-      "label": "Low",
-      "type": "Low",
-      "height_m": 1.1
-    },
-    {
-      "time": "2026-12-24T15:19:38.178Z",
-      "label": "High",
-      "type": "High",
-      "height_m": 5.17
-    },
-    {
-      "time": "2026-12-24T21:48:26.122Z",
-      "label": "Low",
-      "type": "Low",
-      "height_m": 0.78
-    },
-    {
-      "time": "2026-12-25T03:50:41.181Z",
+      "time": "2026-12-25T03:50:40.582Z",
       "label": "High",
       "type": "High",
       "height_m": 5.22
     },
     {
-      "time": "2026-12-25T10:11:58.648Z",
+      "time": "2026-12-25T10:11:57.242Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.07
     },
     {
-      "time": "2026-12-25T16:07:05.578Z",
+      "time": "2026-12-25T16:07:07.224Z",
       "label": "High",
       "type": "High",
       "height_m": 5.3
     },
     {
-      "time": "2026-12-25T22:38:14.514Z",
+      "time": "2026-12-25T22:38:15.115Z",
       "label": "Low",
       "type": "Low",
       "height_m": 0.59
     },
     {
-      "time": "2026-12-26T04:43:06.174Z",
+      "time": "2026-12-26T04:43:04.585Z",
       "label": "High",
       "type": "High",
-      "height_m": 5.23
+      "height_m": 5.22
     },
     {
-      "time": "2026-12-26T10:59:00.998Z",
+      "time": "2026-12-26T10:59:00.184Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.1
     },
     {
-      "time": "2026-12-26T16:55:10.523Z",
+      "time": "2026-12-26T16:55:12.752Z",
       "label": "High",
       "type": "High",
       "height_m": 5.35
     },
     {
-      "time": "2026-12-26T23:27:18.416Z",
+      "time": "2026-12-26T23:27:18.053Z",
       "label": "Low",
       "type": "Low",
       "height_m": 0.51
     },
     {
-      "time": "2026-12-27T05:34:57.782Z",
+      "time": "2026-12-27T05:34:55.310Z",
       "label": "High",
       "type": "High",
       "height_m": 5.14
     },
     {
-      "time": "2026-12-27T11:45:00.642Z",
+      "time": "2026-12-27T11:45:00.496Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.19
     },
     {
-      "time": "2026-12-27T17:44:12.505Z",
+      "time": "2026-12-27T17:44:15.127Z",
       "label": "High",
       "type": "High",
       "height_m": 5.33
     },
     {
-      "time": "2026-12-28T00:16:22.062Z",
+      "time": "2026-12-28T00:16:20.772Z",
       "label": "Low",
       "type": "Low",
       "height_m": 0.55
     },
     {
-      "time": "2026-12-28T06:26:31.812Z",
+      "time": "2026-12-28T06:26:28.665Z",
       "label": "High",
       "type": "High",
       "height_m": 4.97
     },
     {
-      "time": "2026-12-28T12:31:01.360Z",
+      "time": "2026-12-28T12:31:01.955Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.34
     },
     {
-      "time": "2026-12-28T18:34:29.585Z",
+      "time": "2026-12-28T18:34:32.351Z",
       "label": "High",
       "type": "High",
       "height_m": 5.24
     },
     {
-      "time": "2026-12-29T01:06:25.292Z",
+      "time": "2026-12-29T01:06:23.154Z",
       "label": "Low",
       "type": "Low",
       "height_m": 0.72
     },
     {
-      "time": "2026-12-29T07:18:23.577Z",
+      "time": "2026-12-29T07:18:20.038Z",
       "label": "High",
       "type": "High",
       "height_m": 4.75
     },
     {
-      "time": "2026-12-29T13:18:43.929Z",
+      "time": "2026-12-29T13:18:45.291Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.54
     },
     {
-      "time": "2026-12-29T19:26:37.088Z",
+      "time": "2026-12-29T19:26:39.734Z",
       "label": "High",
       "type": "High",
       "height_m": 5.07
     },
     {
-      "time": "2026-12-30T01:58:52.542Z",
+      "time": "2026-12-30T01:58:49.735Z",
       "label": "Low",
       "type": "Low",
-      "height_m": 0.97
+      "height_m": 0.98
     },
     {
-      "time": "2026-12-30T08:11:41.902Z",
+      "time": "2026-12-30T08:11:38.325Z",
       "label": "High",
       "type": "High",
       "height_m": 4.51
     },
     {
-      "time": "2026-12-30T14:10:47.433Z",
+      "time": "2026-12-30T14:10:49.472Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.76
     },
     {
-      "time": "2026-12-30T20:21:43.473Z",
+      "time": "2026-12-30T20:21:45.751Z",
       "label": "High",
       "type": "High",
       "height_m": 4.85
     },
     {
-      "time": "2026-12-31T02:55:31.926Z",
+      "time": "2026-12-31T02:55:28.829Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.27
     },
     {
-      "time": "2026-12-31T09:08:08.367Z",
+      "time": "2026-12-31T09:08:05.231Z",
       "label": "High",
       "type": "High",
       "height_m": 4.3
     },
     {
-      "time": "2026-12-31T15:10:36.867Z",
+      "time": "2026-12-31T15:10:39.346Z",
       "label": "Low",
       "type": "Low",
       "height_m": 1.95
     },
     {
-      "time": "2026-12-31T21:21:31.359Z",
+      "time": "2026-12-31T21:21:33.060Z",
       "label": "High",
       "type": "High",
       "height_m": 4.62
+    },
+    {
+      "time": "2027-01-01T03:57:46.490Z",
+      "label": "Low",
+      "type": "Low",
+      "height_m": 1.54
+    },
+    {
+      "time": "2027-01-01T10:09:15.099Z",
+      "label": "High",
+      "type": "High",
+      "height_m": 4.16
+    },
+    {
+      "time": "2027-01-01T16:19:42.744Z",
+      "label": "Low",
+      "type": "Low",
+      "height_m": 2.07
+    },
+    {
+      "time": "2027-01-01T22:27:26.524Z",
+      "label": "High",
+      "type": "High",
+      "height_m": 4.42
     }
   ]
 }

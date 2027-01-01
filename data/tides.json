@@ -24,32 +24,8 @@
   "source": "Open Waters / Neaps tide predictions using TICON-4 harmonics",
   "source_url": "https://openwaters.io/api",
   "not_for_navigation": true,
-  "generated_at": "2026-12-31T12:25:09.262231+00:00",
+  "generated_at": "2027-01-01T12:53:58.515264+00:00",
   "events": [
-    {
-      "time": "2026-12-31T02:55:28.829Z",
-      "label": "Low",
-      "type": "Low",
-      "height_m": 1.27
-    },
-    {
-      "time": "2026-12-31T09:08:05.231Z",
-      "label": "High",
-      "type": "High",
-      "height_m": 4.29
-    },
-    {
-      "time": "2026-12-31T15:10:39.346Z",
-      "label": "Low",
-      "type": "Low",
-      "height_m": 1.95
-    },
-    {
-      "time": "2026-12-31T21:21:33.060Z",
-      "label": "High",
-      "type": "High",
-      "height_m": 4.61
-    },
     {
       "time": "2027-01-01T03:57:46.490Z",
       "label": "Low",
@@ -211,6 +187,30 @@
       "label": "Low",
       "type": "Low",
       "height_m": 1.32
+    },
+    {
+      "time": "2027-01-08T03:45:19.892Z",
+      "label": "High",
+      "type": "High",
+      "height_m": 4.58
+    },
+    {
+      "time": "2027-01-08T09:52:28.953Z",
+      "label": "Low",
+      "type": "Low",
+      "height_m": 1.53
+    },
+    {
+      "time": "2027-01-08T15:48:09.973Z",
+      "label": "High",
+      "type": "High",
+      "height_m": 4.86
+    },
+    {
+      "time": "2027-01-08T22:17:15.630Z",
+      "label": "Low",
+      "type": "Low",
+      "height_m": 1.2
     }
   ]
 }
